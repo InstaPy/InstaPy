@@ -4,7 +4,7 @@ chardet>=3.0.4,<4
 clarifai>=2.4.1
 configparser>=3.5.0,<4
 EasyProcess>=0.2.3
-emoji>=1.6.0
+emoji>=3.989
 future>=0.17.1
 grpcio>=1.16.1
 idna>=2.7,<3
@@ -17,6 +17,7 @@ PyVirtualDisplay>=0.2.1; sys_platform != 'win32'
 PyYAML>=3.13
 regex>=2018.11.22
 requests>=2.20.1
+hello workd
 selenium>=3.141.0
 setuptools_rust>=0.11.6
 six>=1.11.0

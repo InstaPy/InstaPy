@@ -128,7 +128,7 @@ def set_selenium_local_session(
     )
 
     # add extension to hide selenium
-    browser.install_addon(create_firefox_extension(), temporary=True)
+    browser.install_addon(create_firefox_extension(), temporary=False)
 
     # converts to custom browser
     # browser = convert_selenium_browser(browser)
@@ -239,7 +239,7 @@ def retry(max_retry_count=3, start_page=None):
                 return org_func(*args, **kwargs)
 
             if max_retry_count == 0:
-                print("max retry count is set to 0, this function is useless right now")
+                print("max retry count is set to 0, this function is useless later")
                 return org_func(*args, **kwargs)
 
             # get current page if none is given

@@ -10,7 +10,7 @@ def patch_move_to_element():
             to_element.location_once_scrolled_into_view
         return self.__move_to_element(to_element)
 
-    setattr(ActionChains, "__move_to_element", ref_move_to_element)
+    setattr(ActionChains, "__move_to_element_2", ref_move_to_element)
     setattr(ActionChains, "move_to_element", override_move_to_element)
 
 
