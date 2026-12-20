@@ -11,8 +11,8 @@ select =
 	C901, # complexity
 	E501, # line length
 	E225 # whitespace around operators
-max_complexity = 70
-max_line_length = 200
-show_source = True
+max-complexity = 70
+max-line-length = 200
+show-source = True
 statistics = True
 count = True
